@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ACTIVITY7"/>
+        <attribute name="authors" value="ludwi"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-23 08:45:17 am"/>
+        <attribute name="created" value="bHVkd2k7TEFQVE9QLTVWQk5RUkRVOzIwMjUtMTAtMjM7MDg6MTQ6MjAgYW07Mjk4MA=="/>
+        <attribute name="edited" value="bHVkd2k7TEFQVE9QLTVWQk5RUkRVOzIwMjUtMTAtMjM7MDg6NDU6MTcgYW07MTszMDk4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <call expression="lahat"/>
+        </body>
+    </function>
+    <function name="addition" type="Real" variable="sum">
+        <parameters>
+            <parameter name="num1" type="Real" array="False"/>
+            <parameter name="num2" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="sum" type="Real" array="False" size=""/>
+            <assign variable="sum" expression="num1+num2"/>
+        </body>
+    </function>
+    <function name="lahat" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num1, num2" type="Real" array="False" size=""/>
+            <input variable="num1"/>
+            <input variable="num2"/>
+            <output expression="(&quot;The sum is &quot;&amp;Addition(num1,num2))" newline="True"/>
+            <output expression="(&quot;The sum added to itself is &quot;&amp;Addition(num1,num2)+Addition(num1,num2))" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

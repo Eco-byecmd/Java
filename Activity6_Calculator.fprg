@@ -1,0 +1,127 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Calculator"/>
+        <attribute name="authors" value="Student"/>
+        <attribute name="about" value="Calculator program"/>
+        <attribute name="saved" value="2025-10-09 12:00:00 PM"/>
+        <attribute name="created" value="2025-10-09 12:00:00 PM"/>
+        <attribute name="language" value="English"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="choice" type="Integer" array="False" size=""/>
+            <declare name="num1" type="Real" array="False" size=""/>
+            <declare name="num2" type="Real" array="False" size=""/>
+            <declare name="result" type="Real" array="False" size=""/>
+            <do expression="choice != 5">
+                <output expression="&quot;Choose from the following:&quot;" newline="True"/>
+                <output expression="&quot;[1] for Addition&quot;" newline="True"/>
+                <output expression="&quot;[2] for Subtraction&quot;" newline="True"/>
+                <output expression="&quot;[3] for Multiplication&quot;" newline="True"/>
+                <output expression="&quot;[4] for Division&quot;" newline="True"/>
+                <output expression="&quot;[5] for Exit&quot;" newline="True"/>
+                <output expression="&quot;[6] for Help&quot;" newline="True"/>
+                <output expression="&quot;Enter your choice: &quot;" newline="False"/>
+                <input variable="choice"/>
+                <if expression="choice == 1">
+                    <then>
+                        <output expression="&quot;Enter first number: &quot;" newline="False"/>
+                        <input variable="num1"/>
+                        <output expression="&quot;Enter second number: &quot;" newline="False"/>
+                        <input variable="num2"/>
+                        <assign variable="result" expression="num1 + num2"/>
+                        <output expression="&quot;Step-by-step solution for Addition:&quot;" newline="True"/>
+                        <output expression="&quot;1. First number: &quot; &amp; num1" newline="True"/>
+                        <output expression="&quot;2. Second number: &quot; &amp; num2" newline="True"/>
+                        <output expression="&quot;3. Operation: Addition&quot;" newline="True"/>
+                        <output expression="&quot;4. Result: &quot; &amp; result" newline="True"/>
+                        <output expression="&quot;Result: &quot; &amp; result" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="choice == 2">
+                            <then>
+                                <output expression="&quot;Enter first number: &quot;" newline="False"/>
+                                <input variable="num1"/>
+                                <output expression="&quot;Enter second number: &quot;" newline="False"/>
+                                <input variable="num2"/>
+                                <assign variable="result" expression="num1 - num2"/>
+                                <output expression="&quot;Step-by-step solution for Subtraction:&quot;" newline="True"/>
+                                <output expression="&quot;1. First number: &quot; &amp; num1" newline="True"/>
+                                <output expression="&quot;2. Second number: &quot; &amp; num2" newline="True"/>
+                                <output expression="&quot;3. Operation: Subtraction&quot;" newline="True"/>
+                                <output expression="&quot;4. Result: &quot; &amp; result" newline="True"/>
+                                <output expression="&quot;Result: &quot; &amp; result" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="choice == 3">
+                                    <then>
+                                        <output expression="&quot;Enter first number: &quot;" newline="False"/>
+                                        <input variable="num1"/>
+                                        <output expression="&quot;Enter second number: &quot;" newline="False"/>
+                                        <input variable="num2"/>
+                                        <assign variable="result" expression="num1 * num2"/>
+                                        <output expression="&quot;Step-by-step solution for Multiplication:&quot;" newline="True"/>
+                                        <output expression="&quot;1. First number: &quot; &amp; num1" newline="True"/>
+                                        <output expression="&quot;2. Second number: &quot; &amp; num2" newline="True"/>
+                                        <output expression="&quot;3. Operation: Multiplication&quot;" newline="True"/>
+                                        <output expression="&quot;4. Result: &quot; &amp; result" newline="True"/>
+                                        <output expression="&quot;Result: &quot; &amp; result" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="choice == 4">
+                                            <then>
+                                                <output expression="&quot;Enter first number: &quot;" newline="False"/>
+                                                <input variable="num1"/>
+                                                <output expression="&quot;Enter second number: &quot;" newline="False"/>
+                                                <input variable="num2"/>
+                                                <if expression="num2 == 0">
+                                                    <then>
+                                                        <output expression="&quot;Error: Division by zero!&quot;" newline="True"/>
+                                                        <assign variable="result" expression="0"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="result" expression="num1 / num2"/>
+                                                    </else>
+                                                </if>
+                                                <output expression="&quot;Step-by-step solution for Division:&quot;" newline="True"/>
+                                                <output expression="&quot;1. First number: &quot; &amp; num1" newline="True"/>
+                                                <output expression="&quot;2. Second number: &quot; &amp; num2" newline="True"/>
+                                                <output expression="&quot;3. Operation: Division&quot;" newline="True"/>
+                                                <output expression="&quot;4. Result: &quot; &amp; result" newline="True"/>
+                                                <output expression="&quot;Result: &quot; &amp; result" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="choice == 5">
+                                                    <then>
+                                                        <output expression="&quot;Exiting program. Goodbye!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="choice == 6">
+                                                            <then>
+                                                                <output expression="&quot;Help Menu:&quot;" newline="True"/>
+                                                                <output expression="&quot;[1] Addition: Adds two numbers.&quot;" newline="True"/>
+                                                                <output expression="&quot;[2] Subtraction: Subtracts the second number from the first.&quot;" newline="True"/>
+                                                                <output expression="&quot;[3] Multiplication: Multiplies two numbers.&quot;" newline="True"/>
+                                                                <output expression="&quot;[4] Division: Divides the first number by the second.&quot;" newline="True"/>
+                                                                <output expression="&quot;[5] Exit: Exits the program.&quot;" newline="True"/>
+                                                            </then>
+                                                            <else>
+                                                                <output expression="&quot;Invalid choice. Please try again.&quot;" newline="True"/>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+        </body>
+    </function>
+</flowgorithm>
